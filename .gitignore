@@ -1,0 +1,15 @@
+# Réponses d'étudiants : ce dépôt est public
+*.json
+*.csv
+*.xlsx
+
+# Secrets et réglages personnels
+.env
+.env.*
+CLAUDE.local.md
+.claude/settings.local.json
+
+# État local des outils
+.claude-flow/
+.harnesskit/
+.swarm/
